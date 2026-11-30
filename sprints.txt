@@ -44,4 +44,9 @@ Prezentacja finalna.
 Zrobiłem:
 - stworzyłem prezentację.ipynb wraz z CodeFreezem
 
-Zobowiązania zespołu na następne zajęcia:
+=== Sprint 30.11 ===
+Prezentacja finalna.
+
+[Antonina Bentyn]
+Zrobiłam:
+- stworzyłam plik CodeFreeze 2
