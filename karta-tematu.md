@@ -8,8 +8,6 @@ Pierwsza wersja: mailem do **22.10, 16:45**. Poprawki: mailem do **29.10, 16:45*
 
 ## 1. Skład zespołu
 
-> Rola jest wstępna — można ją zmienić w trakcie projektu bez uzgadniania.
-
 | Imię i nazwisko | Nr albumu | Rola (wstępna) |
 | --- | --- | --- |
 | Mateusz Paduch | 31162 | Generowanie danych, Algorytm, Dokumentacja |

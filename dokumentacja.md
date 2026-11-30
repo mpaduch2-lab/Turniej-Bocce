@@ -3,13 +3,13 @@
 **Zespół:** Z9 · grupa L2 · **Repozytorium:** "https://github.com/mpaduch2-lab/Turniej-Bocce"
 Sztuczna inteligencja — laboratorium · Collegium Da Vinci · rok akad. 2026/2027
 
-## 1. Problem *(rubryka A)*
+## 1. Problem 
 
 System będzie przeznaczony dla organizatorów/organizatorek turniejów. Dla zachowania największego napięcia wśród oglądających oraz zapewnienie poczucia sprawiedliwości i równego traktowania wszystkich, drużyny biorące udział w turnieju nie powinny znacząco odbiegać od siebie poziomem umiejętności, co jest trudne do zrobienia. System zwraca podział zawodników na drużyny z zachowaniem jak najmniejszej różnicy statystyk między drużynami.
 
 Do systemu wchodzą znormalizowane statystyki graczy (liczba graczy - wierszy musi być podzielna przez 3) wraz z ich imieniem i nazwiskiem w postaci pliku o rozszerzeniu .csv. Z systemu wychodzi lista indeksów oznaczających kolejność zawodników z których kolejne trójki składają się na jedną drużynę. Otrzymane drużyny mają zbliżone do siebie średnie statystyki.
 
-## 2. Dlaczego SI i dlaczego ta technika *(B · 7 pkt)*
+## 2. Dlaczego SI i dlaczego ta technika 
 
 Zwykły algorytm nie pasuje do problemu gdyż ma on zbyt wiele parametrów i możliwości - **przepis jest za drogi**. Algorytm zwykły zająłby zbyt dużo czasu dla dużej liczby uczestników. Ilość kombinacji do sprawdzenia dla n zawodników (podzielonych na drużyny trzyosobowe) wyraża się wzorem:
 
@@ -50,11 +50,11 @@ Wybraliśmy algorytm genetyczny zamiast przeglądu wszystkich możliwości (brut
 
 Nie wykorzystaliśmy sieci neuronowej, gdyż sieć neuronowa wymagałaby posiadania obszernego zbioru danych treningowych oraz skomplikowanej architektury (np. uczenia ze wzmocnieniem), podczas gdy podział graczy na zbalansowane drużyny to czysta optymalizacja kombinatoryczna, którą algorytm genetyczny rozwiązuje bezpośrednio i efektywnie bez potrzeby kosztownej fazy treningowej.
 
-## 3. Dane *(B · 8 pkt)*
+## 3. Dane 
 
 Dane generowane są przy pomocy skrytpu generator.py. Generuje on po 3 niezależne zestawy danych (seed 1, 2, 3) w różnych wielkościach (12, 24, i 48 wierszy). Dane składają się z ośmiu kolumn - jednej teksotwej (przykładowe Imię i nazwisko) oraz 7 liczbowych (Celność, Panowanie nad stresem, Poziom koncentracji, Siła rzutu, Skuteczność rzutów, Dostosowywanie się do terenu, Umiejętność czytania gry) które są znormalizowane (z przedziału $[0, 1]$) i generowane na podstawie rozkładu normalnego $\mathcal{N}(0.5, 0.1)$.
 
-## 4. Rozwiązanie *(A · 10 pkt, B · 5 pkt)*
+## 4. Rozwiązanie 
 
 ### 1. Schemat działania systemu
 
@@ -134,7 +134,7 @@ W projekcie zastosowano następujące parametry:
 
 Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1`, `v2`, `v3`). Dla każdej konfiguracji liczby zawodników i wersji danych algorytm uruchamiany jest trzydzieści razy. Następnie obliczana jest średnia wartość funkcji przystosowania uzyskanych wyników, co pozwala ocenić skuteczność algorytmu i wpływ losowości na otrzymywane rozwiązania.
 
-## 5. Ewaluacja *(B · 8 pkt)*
+## 5. Ewaluacja 
 
 **Metryka:** Funkcja zrównoważenia drużyn oparta na średnim błędzie kwadratowym (MSE), mierząca odchylenie średnich statystyk poszczególnych drużyn od średniej wszystkich graczy w turnieju.
 
@@ -205,7 +205,7 @@ Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1
 | **Mateusz** | Przygotowanie generatora danych (`generator.py`) oraz zestawów testowych CSV (12, 24, 48 graczy), implementacja algorytmu genetycznego (`implementation_genetic_algorithm.py`), uzupełnienie sekcji 1–2 dokumentacji oraz `README.md`. |
 | **Antonina Bentyn** | Uruchomienie i ewaluacja algorytmu na wszystkich zestawach danych (12, 24 i 48 graczy – 270 uruchomień), analiza wydajności, powtarzalności i przypadków brzegowych, opracowanie sekcji 6, 7 i 8 dokumentacji (`dokumentacja.md`). |
 
-## 10. Uruchomienie *(C · 4 pkt)*
+## 10. Uruchomienie 
 ```
 git clone https://github.com/mpaduch2-lab/Turniej-Bocce
 cd Turniej-Bocce

@@ -20,9 +20,9 @@ We used genetic algorithm because it quickly finds balanced team combinations ou
 
 | Case / Dataset | Baseline (Random) | PyGAD Library | Our Genetic Algorithm |
 | :--- | :--- | :--- | :--- |
-| **12 players** | 0.06611 | 0.01410 | 0.01475 |
-| **24 players** | 0.15129 | 0.05062 | 0.04134 |
-| **48 players** | 0.33194 | 0.16160 | 0.10497 |
+| **12 players** | 0.06611 | 0.01540 | 0.01540 |
+| **24 players** | 0.15129 | 0.05957 | 0.04651 |
+| **48 players** | 0.33194 | 0.16130 | 0.10536 |
 
 *Note: The values in the table represent the average MSE calculated from 3 independent datasets (v1, v2, v3).*
 
@@ -37,6 +37,7 @@ cd Turniej-Bocce
 pip install -r requirements.txt
 python implementation_genetic_algorithm.py
 ```
+
 Requirements:
 - python 3.8 (or newer)
 - libraries from requirements.txt
