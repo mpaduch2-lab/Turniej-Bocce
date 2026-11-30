@@ -119,7 +119,7 @@ if __name__ == "__main__":
         fitnesses = []
         for version in [1, 2, 3]:
             for iteration in range(30):
-                best_chrom, fitness = run_genetic_algorithm(f"{players}_gracze_v{version}.csv")
+                best_chrom, fitness, _, _ = run_genetic_algorithm(f"{players}_gracze_v{version}.csv")
                 # print("=== Wynik Optymalizacji Turnieju Bocce ===")
                 # for team in range(TEAM_AMOUNT):
                 #     print(50*"=-")

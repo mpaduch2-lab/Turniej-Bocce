@@ -144,9 +144,9 @@ Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1
 
 | Przypadek / Zbiór | Punkt odniesienia (Losowy) | Biblioteka PyGAD | Nasz Algorytm Genetyczny |
 | :--- | :--- | :--- | :--- |
-| **12 graczy** | 0.06611 | 0.01410 | 0.01475 |
-| **24 graczy** | 0.15129 | 0.05062 | 0.04134 |
-| **48 graczy** | 0.33194 | 0.16160 | 0.10497 |
+| **12 graczy** | 0.06611 | 0.01540 | 0.01540 |
+| **24 graczy** | 0.15129 | 0.05957 | 0.04651 |
+| **48 graczy** | 0.33194 | 0.16130 | 0.10536 |
 
 *Uwaga: Wartości w tabeli stanowią uśredniony błąd MSE wyznaczony z 3 niezależnych zestawów danych (v1, v2, v3).*
 
@@ -159,27 +159,6 @@ Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1
 #### Wnioski z przeprowadzonej analizy:
 1. **Wyraźna przewaga optymalizacji:** Zastosowanie algorytmu genetycznego z biblioteki PyGAD pozwoliło na wielokrotne obniżenie błędu zrównoważenia drużyn (MSE) w porównaniu do losowego podziału zawodników we wszystkich przetestowanych wariantach.
 2. **Skalowalność rozwiązania:** Dla standardowego turnieju (n = 48 graczy) przestrzeń możliwych podziałów jest astronomicznie duża. Metoda losowa uzyskuje bardzo wysoki błąd (MSE ≈ 0.33), podczas gdy PyGAD redukuje go ponad dwukrotnie (MSE ≈ 0.16), co dowodzi praktycznej skuteczności algorytmu genetycznego w rozwiązywaniu tego problemu.
-
-#### Tabela z wynikami eksperymentu (Średnia wartość MSE):
-
-| Przypadek / Zbiór | Punkt odniesienia (Losowy) | Biblioteka PyGAD | Nasz Algorytm Genetyczny |
-| :--- | :--- | :--- | :--- |
-| **12 graczy** | 0.06611 | 0.01410 | *(uzupełni Mateusz)* |
-| **24 graczy** | 0.15129 | 0.05062 | *(uzupełni Mateusz)* |
-| **48 graczy** | 0.33194 | 0.16160 | *(uzupełni Mateusz)* |
-
-*Uwaga: Wartości w tabeli stanowią uśredniony błąd MSE wyznaczony z 3 niezależnych zestawów danych (v1, v2, v3).*
-
-#### Wykresy porównawcze:
-
-![Porównanie wyników 12 graczy](wykres_porownanie_12_graczy.png)
-![Porównanie wyników 24 graczy](wykres_porownanie_24_graczy.png)
-![Porównanie wyników 48 graczy](wykres_porownanie_48_graczy.png)
-
-#### Wnioski z przeprowadzonej analizy:
-1. **Wyraźna przewaga optymalizacji:** Zastosowanie algorytmu genetycznego z biblioteki PyGAD pozwoliło na wielokrotne obniżenie błędu zrównoważenia drużyn (MSE) w porównaniu do losowego podziału zawodników we wszystkich przetestowanych wariantach.
-2. **Skalowalność rozwiązania:** Dla standardowego turnieju (n = 48 graczy) przestrzeń możliwych podziałów jest astronomicznie duża. Metoda losowa uzyskuje bardzo wysoki błąd (MSE ≈ 0.33), podczas gdy PyGAD redukuje go ponad dwukrotnie (MSE ≈ 0.16), co dowodzi praktycznej skuteczności algorytmu genetycznego w rozwiązywaniu tego problemu.
-## 6. Wymagania niefunkcjonalne *(A · 5 pkt)*
 
 ## 6. Wymagania niefunkcjonalne
 
@@ -188,10 +167,9 @@ Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1
   * Parametry uruchomienia algorytmu: wielkość populacji `POPULATION_SIZE = 40`, liczba pokoleń `GENERATIONS = 100`, współczynnik mutacji `MUTATION_RATE = 0.15`.
   * Pełna ewaluacja obejmująca **270 uruchomień** (zestawy po 12, 24 i 48 graczy × 3 warianty plików × 30 powtórzeń) trwa około **15–25 sekund** (pojedyncze wywołanie algorytmu wykonuje się w ułamku sekundy).
   * **Wyniki ewaluacji (średnia wartość funkcji przystosowania `fitness` – im bliżej `0`, tym bardziej wyrównane są drużyny):**
-    * **12 graczy (4 drużyny):** `0.01115`
-    * **24 graczy (8 drużyn):** `0.01121`
-    * **48 graczy (16 drużyn):** `0.01151`
-    * Wniosek: Algorytm utrzymuje bardzo wysoką i stabilną jakość wyrównania składów nawet przy 4-krotnym zwiększeniu liczby zawodników.
+    * **12 graczy (4 drużyny):** `0.01540`
+    * **24 graczy (8 drużyn):** `0.04651`
+    * **48 graczy (16 drużyn):** `0.10536`
 * **Obsługa złych lub brakujących danych:**
   * Brak pliku CSV lub błąd w jego nazwie powoduje zatrzymanie programu wyjątkiem `FileNotFoundError` (brak obsługi błędów `try-except`).
   * Jeśli liczba graczy nie dzieli się przez 3, operacja dzielenia całkowitego (`TEAM_AMOUNT = NUM_PLAYERS // 3`) ucina nadmiarowe osoby, które nie zostają przydzielone do żadnej drużyny.

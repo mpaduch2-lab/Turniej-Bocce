@@ -52,12 +52,10 @@ def uruchom_pygad(statystyki):
     return najlepsze_mse
 
 if __name__ == "__main__":
-    sciezka_downloads = os.path.join(os.path.expanduser("~"), "Downloads")
-    
     szukane_pliki = []
     for n_graczy in [12, 24, 48]:
         for v in [1, 2, 3]:
-            wzorzec = os.path.join(sciezka_downloads, "**", f"{n_graczy}_gracze_v{v}.csv")
+            wzorzec = os.path.join(f"{n_graczy}_gracze_v{v}.csv")
             dopasowania = glob.glob(wzorzec, recursive=True)
             if dopasowania:
                 szukane_pliki.append(dopasowania[0])
@@ -107,7 +105,7 @@ if __name__ == "__main__":
         plt.title(f'Porównanie wyników dla n={n} graczy')
         plt.grid(axis='y', linestyle='--', alpha=0.7)
         
-        sciezka_wykresu = os.path.join(sciezka_downloads, f'wykres_porownanie_{n}_graczy.png')
+        sciezka_wykresu = os.path.join(f'wykres_porownanie_{n}_graczy.png')
         plt.savefig(sciezka_wykresu)
         plt.close()
 
