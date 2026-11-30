@@ -22,6 +22,11 @@ Zobowiązanie zespołu na następne zajęcia: Sfinalizowanie dokumentacji i przy
 === Sprint 19.11 ===
 Implementacja algorytmu generycznego.
 
+[Antonina Bentyn]
+Zrobiłam:
+- uzupełniłam podpunkty 6-9 w pliku dokumentacja.md.
+- zrobiłam ewaluację na wszystkich zestawach danych (dla 12, 24 i 48 osób)
+
 [Mateusz Paduch]
 Zrobiłem: 
 - przeanalizowałem sposób zapisu problemu w postaci osobników i funkcji przystosowania
@@ -31,4 +36,12 @@ Zrobiłem:
 - uzupełniłem dokumentację dotyczącą wyników algorytmu genetycznego
 
 Blokuje nas: nic
+
+=== Sprint 26.11 ===
+Prezentacja finalna.
+
+[Mateusz Paduch]
+Zrobiłem:
+- stworzyłem prezentację.ipynb wraz z CodeFreezem
+
 Zobowiązania zespołu na następne zajęcia:
