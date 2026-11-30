@@ -167,10 +167,9 @@ Dodatkowo eksperymenty przeprowadzane są na trzech wersjach plików danych (`v1
   * Parametry uruchomienia algorytmu: wielkość populacji `POPULATION_SIZE = 40`, liczba pokoleń `GENERATIONS = 100`, współczynnik mutacji `MUTATION_RATE = 0.15`.
   * Pełna ewaluacja obejmująca **270 uruchomień** (zestawy po 12, 24 i 48 graczy × 3 warianty plików × 30 powtórzeń) trwa około **15–25 sekund** (pojedyncze wywołanie algorytmu wykonuje się w ułamku sekundy).
   * **Wyniki ewaluacji (średnia wartość funkcji przystosowania `fitness` – im bliżej `0`, tym bardziej wyrównane są drużyny):**
-    * **12 graczy (4 drużyny):** `0.01115`
-    * **24 graczy (8 drużyn):** `0.01121`
-    * **48 graczy (16 drużyn):** `0.01151`
-    * Wniosek: Algorytm utrzymuje bardzo wysoką i stabilną jakość wyrównania składów nawet przy 4-krotnym zwiększeniu liczby zawodników.
+    * **12 graczy (4 drużyny):** `0.01475`
+    * **24 graczy (8 drużyn):** `0.04134`
+    * **48 graczy (16 drużyn):** `0.10497`
 * **Obsługa złych lub brakujących danych:**
   * Brak pliku CSV lub błąd w jego nazwie powoduje zatrzymanie programu wyjątkiem `FileNotFoundError` (brak obsługi błędów `try-except`).
   * Jeśli liczba graczy nie dzieli się przez 3, operacja dzielenia całkowitego (`TEAM_AMOUNT = NUM_PLAYERS // 3`) ucina nadmiarowe osoby, które nie zostają przydzielone do żadnej drużyny.
